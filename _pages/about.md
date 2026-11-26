@@ -11,7 +11,8 @@ profile:
   more_info: >
     <p>Bush House, 30 Aldwych</p>
     <p>London WC2B 4BG</p>
-    <p>yali.du@kcl.ac.uk</p>
+    <p><a href="mailto:yali.du@kcl.ac.uk">yali.du@kcl.ac.uk</a> (preferred)</p>
+    <p><a href="mailto:yali.du@turing.ac.uk">yali.du@turing.ac.uk</a></p>
 
 selected_papers: false
 social: true
@@ -42,27 +43,27 @@ Three connected directions in the Cooperative AI Lab. The goal: agents that can 
 <h4 style="color:var(--global-theme-color);margin-bottom:.3rem;">Evaluating agent societies</h4>
 <p><em>What emerges when many agents interact under mixed motives?</em></p>
 <ul>
-<li><a href="https://arxiv.org/abs/2503.14576">SocialJax</a> (ICLR '26)</li>
-<li>OpenSocialJax (arXiv '26)</li>
-<li>LLM agent populations (AAMAS '25)</li>
+<li><a href="https://arxiv.org/abs/2503.14576">SocialJax</a>: evaluation suite for sequential social dilemmas</li>
+<li><a href="https://arxiv.org/abs/2610.13710">OpenSocialJax</a>: social adaptation under open-ended dynamics</li>
+<li><a href="https://ifaamas.csc.liv.ac.uk/Proceedings/aamas2025/pdfs/p2786.pdf">Cooperation in systems of LLM agents</a></li>
 </ul>
 </div>
 <div>
 <h4 style="color:var(--global-theme-color);margin-bottom:.3rem;">Learning &amp; aligning</h4>
 <p><em>How can agents coordinate at scale, with partners and with humans?</em></p>
 <ul>
-<li>Scalable networked MARL (Nature MI '24, NeurIPS '25)</li>
-<li>Coalition formation with bi-level RL: BRIDGE (ICLR '26)</li>
-<li>Zero-shot human–AI coordination (NeurIPS '23)</li>
-<li>Learning from human and language feedback (ICML '25, EMNLP '25)</li>
+<li>Scalable networked MARL: <a href="https://www.nature.com/articles/s42256-024-00879-7">large-scale network control</a>, <a href="https://neurips.cc/virtual/2025/poster/116991">causality meets locality</a></li>
+<li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/6960aa296f19962a8efcb21445acdee3-Abstract-Conference.html">BRIDGE</a>: coalition formation with bi-level RL</li>
+<li><a href="https://nips.cc/virtual/2023/poster/72748">Zero-shot human–AI coordination</a></li>
+<li>Learning from human and language feedback: <a href="https://arxiv.org/abs/2503.02077">M3HF</a>, <a href="https://arxiv.org/abs/2502.11918">VLP</a></li>
 </ul>
 </div>
 <div>
 <h4 style="color:var(--global-theme-color);margin-bottom:.3rem;">Safety &amp; oversight</h4>
 <p><em>How do we keep agent societies safe and accountable?</em></p>
 <ul>
-<li>Delegation safety: BazaarBench (arXiv '26)</li>
-<li>Safe MARL with language constraints (AAAI '26)</li>
+<li>Delegation safety: <a href="https://arxiv.org/abs/2610.06748">BazaarBench</a></li>
+<li><a href="https://ojs.aaai.org/index.php/AAAI/article/view/41138">Safe MARL with natural language constraints</a></li>
 <li>Multi-agent AI safety and governance</li>
 </ul>
 </div>
