@@ -38,7 +38,7 @@ I received the AAAI New Faculty Highlights Award and was named a Rising Star in 
 
 Four connected directions in the Cooperative AI Lab. The goal: agents that can **learn, coordinate and remain safe** in multi-agent, human-centred and embodied environments.
 
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem;margin:1.2rem 0;">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem 2.5rem;margin:1.2rem 0;">
 <div>
 <h4 style="color:var(--global-theme-color);margin-bottom:.3rem;">Evaluating agent societies</h4>
 <p><em>What emerges when many agents interact under mixed motives?</em></p>
