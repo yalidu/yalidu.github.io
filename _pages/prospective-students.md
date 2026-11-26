@@ -28,10 +28,10 @@ I normally recruit 2–3 PhD students each year.
 
 Funded postdoc positions are announced on the [home page]({{ '/' | relative_url }}) when available. I am also happy to support strong candidates applying for fellowships to join the lab, including King's fellowship schemes and, for Chinese citizens, the CSC-funded Postdoc Programme.
 
-To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `CooperativeAI-POSTDOC | Your Name`, attaching your CV and a short research proposal.
+To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `KCL-PostDoc | Your Name`, attaching your CV and a short research proposal.
 
 ## Visiting Students and Interns
 
 I host (remote and in-person) visiting students. Formal visits are arranged through King's [Visiting Research Students](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students) programme.
 
-To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `CooperativeAI-VISIT | Your Name`, attaching your CV and the dates and length of the visit you have in mind.
+To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `KCL-Visit | Your Name`, attaching your CV and the dates and length of the visit you have in mind.

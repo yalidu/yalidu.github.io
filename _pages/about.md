@@ -36,7 +36,7 @@ I received the AAAI New Faculty Highlights Award and was named a Rising Star in 
 
 ## Research: Safe and Cooperative AI
 
-Three connected directions in the Cooperative AI Lab. The goal: agents that can **learn, coordinate and remain safe** in multi-agent and human-centred environments.
+Four connected directions in the Cooperative AI Lab. The goal: agents that can **learn, coordinate and remain safe** in multi-agent, human-centred and embodied environments.
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem;margin:1.2rem 0;">
 <div>
@@ -55,16 +55,26 @@ Three connected directions in the Cooperative AI Lab. The goal: agents that can 
 <li>Scalable networked MARL: <a href="https://www.nature.com/articles/s42256-024-00879-7">large-scale network control</a>, <a href="https://neurips.cc/virtual/2025/poster/116991">causality meets locality</a></li>
 <li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/6960aa296f19962a8efcb21445acdee3-Abstract-Conference.html">BRIDGE</a>: coalition formation with bi-level RL</li>
 <li><a href="https://nips.cc/virtual/2023/poster/72748">Zero-shot human–AI coordination</a></li>
-<li>Learning from human and language feedback: <a href="https://arxiv.org/abs/2503.02077">M3HF</a>, <a href="https://arxiv.org/abs/2502.11918">VLP</a></li>
+<li>Learning from human feedback: <a href="https://arxiv.org/abs/2503.02077">M3HF</a></li>
 </ul>
 </div>
 <div>
 <h4 style="color:var(--global-theme-color);margin-bottom:.3rem;">Safety &amp; oversight</h4>
 <p><em>How do we keep agent societies safe and accountable?</em></p>
 <ul>
-<li>Delegation safety: <a href="https://arxiv.org/abs/2610.06748">BazaarBench</a></li>
+<li><a href="https://arxiv.org/abs/2205.10330">A review of safe RL</a>: methods, theory and applications</li>
 <li><a href="https://ojs.aaai.org/index.php/AAAI/article/view/41138">Safe MARL with natural language constraints</a></li>
-<li>Multi-agent AI safety and governance</li>
+<li>Delegation safety: <a href="https://arxiv.org/abs/2610.06748">BazaarBench</a></li>
+</ul>
+</div>
+<div>
+<h4 style="color:var(--global-theme-color);margin-bottom:.3rem;">Robot control &amp; embodied AI</h4>
+<p><em>How do agents act safely and reliably in the physical world?</em></p>
+<ul>
+<li><a href="https://sites.google.com/view/aij-safe-marl/">Safe MARL for multi-robot control</a></li>
+<li><a href="https://arxiv.org/abs/2606.24010">Safe hierarchical MARL via constraint manifold control</a></li>
+<li><a href="https://arxiv.org/abs/2502.11918">VLP</a>: vision-language preference learning for manipulation</li>
+<li><a href="https://arxiv.org/abs/2310.09574">Continuous control with hard constraints</a></li>
 </ul>
 </div>
 </div>
