@@ -6,33 +6,35 @@ nav: true
 nav_order: 2
 ---
 
-### Editorships and Organisation Committee 
-* Organization committee for [NeurIPS 2024](https://aamas2023.soton.ac.uk/).
-* Organization committee for [AAMAS 2023](https://aamas2023.soton.ac.uk/)
-* Organizer for workshop on [ Reasoning and Planning for Large Language Models](https://sites.google.com/view/cmas24) for ICLR 2025
-* Organizer for workshop on [Citizen-Centric Multi Agent Systems](https://sites.google.com/view/cmas24) for AAMAS 2024 and 2025
-* Organizer for [the 1st International Workshop on Safe Reinforcement Learning Theory and its Applications, 2022](https://saferl.online/2022/)
-* Guest Editor for Journal of AAMAS, [Special Issue on Citizen-Centric AI Systems](https://link.springer.com/collections/fjfgjaafef)
-* Guest Editor for Robotics and Computer-Integrated Manufacturing, Special issue on [Generative Artificial Intelligence for Robotics and Smart Manufacturing](https://www.sciencedirect.com/special-issue/316410/generative-artificial-intelligence-for-robotics-and-smart-manufacturing?utm_campaign=STMJ_250818_STMJIN_OA&utm_medium=email&utm_acid=258887543&SIS_ID=&dgcid=STMJ_250818_STMJIN_OA&CMX_ID=&utm_in=DM530315&utm_source=AC_)
-* Associate Editor for [IEEE Transactions on AI](https://cis.ieee.org/publications/ieee-transactions-on-artificial-intelligence) 
+### Editorial
 
-### Chair/PC/Senior PC
-* Area Chair for [NeurIPS 2024](https://neurips.cc/Conferences/2024), [ICML 2025](), [IJCAI 2025]() 
-* Senior PC for [ECAI 2024](https://www.ecai2024.eu/), [ECAI 2025](), [AAAI 2022](https://aaai.org/Conferences/AAAI-22/)
-* PC & Reviewer for 
-     ICML (2020-present); 
-     NeurIPS(2020-present); 
-     ICLR(2021-present);
-     AAMAS (2022-present)
-     IROS (2020-present);
-     IJCAI-PRICAI (2020-present); 
-     AAAI (2020-present); 
-     theWebConf(2022-present); 
+- Associate Editor, [IEEE Transactions on Artificial Intelligence](https://cis.ieee.org/publications/ieee-transactions-on-artificial-intelligence)
+- Guest Editor, Journal of Autonomous Agents and Multi-Agent Systems, [Special Issue on Citizen-Centric AI Systems](https://link.springer.com/collections/fjfgjaafef)
+- Guest Editor, Robotics and Computer-Integrated Manufacturing, [Special Issue on Generative Artificial Intelligence for Robotics and Smart Manufacturing](https://www.sciencedirect.com/special-issue/316410/generative-artificial-intelligence-for-robotics-and-smart-manufacturing)
 
-### Journal (Invited Reviewer)
-* IEEE Transactions on Neural Networks and Learning Systems
-* IEEE Transactions on Multimedia
-* IEEE Transactions on Automation Science and Engineering
-* Elsevier Pattern Recognition
-* Elsevier Journal of Information Sciences
-* Elsevier Neurocomputing
+### Organising Committees
+
+- [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
+- DAI 2025
+- [NeurIPS 2024](https://neurips.cc/Conferences/2024)
+- [AAMAS 2023](https://aamas2023.soton.ac.uk/)
+
+### Workshops and Events Organised
+
+- ELLIS UnConference on [Multi-Agent AI for Scientific Discovery](https://yalidu.github.io/ellis-multi-agent-workshop-2026/), 2026
+- [Agentic AI Frontier Online Seminar](https://agentic-ai-frontier-seminar.github.io/index.html), weekly series
+- Workshop on Reasoning and Planning for Large Language Models, ICLR 2025
+- Workshop on [Citizen-Centric Multi-Agent Systems](https://sites.google.com/view/cmas24), AAMAS 2024 and 2025
+- [1st International Workshop on Safe Reinforcement Learning Theory and its Applications](https://saferl.online/2022/), 2022
+- Tutorial on [Cooperative Multi-Agent Learning](https://sites.google.com/view/multi-agent-tutorial/home), ACML 2022 and AAAI 2023
+
+### Senior Area Chair / Area Chair / Senior PC
+
+- Senior Area Chair: [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/), [NAACL 2027](https://2027.naacl.org/)
+- Area Chair: NeurIPS (2024–), ICML (2025–), ICLR, IJCAI (2025–)
+- Senior PC: ECAI 2024, ECAI 2025, AAAI 2022
+
+### Programme Committee and Reviewing
+
+- Conferences: ICML, NeurIPS (2020–); ICLR (2021–); AAMAS (2022–); IJCAI, AAAI, IROS (2020–); The Web Conference (2022–)
+- Journals: IEEE Transactions on Neural Networks and Learning Systems; IEEE Transactions on Multimedia; IEEE Transactions on Automation Science and Engineering; Pattern Recognition; Information Sciences; Neurocomputing

@@ -27,7 +27,7 @@ I am a Senior Lecturer (Associate Professor) in AI at King's College London, whe
 
 My research develops **cooperative and safe AI agents** that can learn, coordinate, and align with humans in complex decision-making environments, with a focus on scalable multi-agent learning, human–AI coordination, and value alignment.
 
-I received the AAAI New Faculty Highlights Award and was named a Rising Star in AI by KAUST in 2023. I serve as Senior Area Chair for AAMAS and NAACL, Area Chair for NeurIPS, ICML, ICLR and IJCAI, and Associate Editor for IEEE Transactions on Artificial Intelligence, and have served on the organising committees of AAMAS 2023, NeurIPS 2024, DAI 2025 and AAMAS 2027.
+I received the AAAI New Faculty Highlights Award and was named a Rising Star in AI by KAUST in 2023. I am Senior Area Chair for AAMAS 2027 and NAACL 2027, Area Chair for NeurIPS, ICML, ICLR and IJCAI, and Associate Editor for IEEE Transactions on Artificial Intelligence, and have served on the organising committees of AAMAS 2023, NeurIPS 2024, DAI 2025 and AAMAS 2027.
 
 <div style="border:1px solid var(--global-theme-color);border-radius:8px;padding:12px 16px;margin:1.2rem 0;overflow:hidden;">
 <strong>Join us.</strong> I normally recruit 2–3 PhD students each year. If you are interested in joining the lab, please read the guidance for <a href="{{ '/prospective-students/' | relative_url }}"><strong>prospective students</strong></a> before getting in touch.
@@ -52,6 +52,7 @@ Three connected directions in the Cooperative AI Lab. The goal: agents that can 
 <p><em>How can agents coordinate at scale, with partners and with humans?</em></p>
 <ul>
 <li>Scalable networked MARL (Nature MI '24, NeurIPS '25)</li>
+<li>Coalition formation with bi-level RL: BRIDGE (ICLR '26)</li>
 <li>Zero-shot human–AI coordination (NeurIPS '23)</li>
 <li>Learning from human and language feedback (ICML '25, EMNLP '25)</li>
 </ul>
@@ -85,7 +86,9 @@ Full publication list: [Cooperative AI Lab publications](https://coopai.kcl.ac.u
 | Oct&nbsp;2026 | Invited speaker at the [HKIAS International Conference on Multi-Agent Systems and AI 2026](https://www.cityu.edu.hk/ias/prd/event/multi-agent-system-and-ai-2026/); academic visits to HKUST, PolyU and HKBU. |
 | Oct&nbsp;2026 | Invited talk at the Oxford Control Seminar Series, [Control Group](https://eng.ox.ac.uk/control/), University of Oxford. |
 | Jun&nbsp;2026 | Invited to serve as Senior Area Chair for [NAACL 2027](https://2027.naacl.org/) and [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/). |
+| May&nbsp;2026 | Two papers accepted to ICML 2026 and one to ACL 2026 Findings. |
 | Mar&nbsp;2026 | Two [Responsible AI UK](https://rai.ac.uk/ai-robotics-research-awards/) AI & Robotics Best Research Paper Awards. |
+| Jan&nbsp;2026 | Three papers accepted to ICLR 2026, including [SocialJax](https://arxiv.org/abs/2503.14576). |
 | Jan&nbsp;2026 | Joined [ELLIS](https://ellis.eu/person/yali-du) as an ELLIS Member. |
 
 </div>
