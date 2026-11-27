@@ -81,13 +81,10 @@ Four connected directions in the Cooperative AI Lab. The goal: agents that can *
 
 Full publication list: [Cooperative AI Lab publications](https://coopai.kcl.ac.uk/publications/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=7tj9yu8AAAAJ)
 
-## Announcements
-
-- We run the [Agentic AI Frontier Online Seminar](https://agentic-ai-frontier-seminar.github.io/index.html) every Friday at 9 AM PT. Check the upcoming sessions and subscribe to the mailing list.
-- We receive support from the [UK AI Security Institute](https://www.aisi.gov.uk/) for our research on the systemic safety of large language models, with a focus on the emergent behaviours of LLM agent groups. One postdoc position is funded.
-- [SocialJax](https://github.com/cooperativex/SocialJax), a suite of sequential social dilemma environments for multi-agent RL in JAX, developed with Joel Leibo (Google DeepMind).
-
 ## News
+
+- **Weekly seminar.** We run the [Agentic AI Frontier Online Seminar](https://agentic-ai-frontier-seminar.github.io/index.html) every Friday at 9 AM PT. Check the upcoming sessions and subscribe to the mailing list.
+- **Funding.** Our research on the systemic safety of large language models, with a focus on the emergent behaviours of LLM agent groups, is supported by the [UK AI Security Institute](https://www.aisi.gov.uk/).
 
 <div class="news-table" markdown="1">
 
