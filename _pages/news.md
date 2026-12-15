@@ -4,8 +4,8 @@ title: News
 permalink: /news/
 ---
 
-* Dec 2026, Invited mentor at the [Women in Machine Learning (WiML) Workshop](https://www.wimlworkshop.org/) at NeurIPS 2026, Paris.
 * 12 Dec 2026, Invited talk, *When the Environment Is Other Agents: Cooperation of LLM Agents Under Changing Partners, Incentives and Feedback*, at the NeurIPS 2026 workshop on [Foundations of LLM Post-Training in Changing Environments](https://www.fllmpt-work.shop/program/), Paris.
+* 10 Dec 2026, Invited mentor at the [Women in Machine Learning (WiML) Workshop](https://www.wimlworkshop.org/) at NeurIPS 2026, Paris.
 * 8 Dec 2026, Organising the ELLIS UnConference on [Multi-Agent AI for Scientific Discovery](https://yalidu.github.io/ellis-multi-agent-workshop-2026/).
 * 11 Nov 2026, Invited talk at the [Department of Chemistry](https://www.liverpool.ac.uk/chemistry/), University of Liverpool, at the invitation of [Prof. Andy Cooper](https://www.liverpool.ac.uk/people/andrew-cooper) and [Dr Xenofon Evangelopoulos](https://www.liverpool.ac.uk/people/xenofon-evangelopoulos).
 * 8 Nov 2026, Invited keynote at the [LLM Agents for Social Simulation Workshop](https://lassworkshop26.github.io/) at CIKM 2026.
