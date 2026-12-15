@@ -88,6 +88,7 @@ Full publication list: [Cooperative AI Lab publications](https://coopai.kcl.ac.u
 
 <div class="news-table" markdown="1">
 
+| Dec&nbsp;2026 | Invited talk at the NeurIPS 2026 workshop on [Foundations of LLM Post-Training in Changing Environments](https://www.fllmpt-work.shop/program/), Paris. |
 | Dec&nbsp;2026 | Organising the ELLIS UnConference on [Multi-Agent AI for Scientific Discovery](https://yalidu.github.io/ellis-multi-agent-workshop-2026/). |
 | Nov&nbsp;2026 | Invited talk at the [Department of Chemistry](https://www.liverpool.ac.uk/chemistry/), University of Liverpool. |
 | Nov&nbsp;2026 | Invited keynote at the [LLM Agents for Social Simulation Workshop](https://lassworkshop26.github.io/) at CIKM 2026. |
