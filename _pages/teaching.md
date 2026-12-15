@@ -26,7 +26,7 @@ An introduction to Stochastic Games for Multi-Agent Learning, Evaluation of Huma
 [slides](https://drive.google.com/file/d/101TahcW_BVVFkq88_h8mSuJWAZ3P7aOQ/view?usp=sharing)
 
 ## Recent Talks
-* **Invited talk**, NeurIPS 2026 workshop on [Foundations of LLM Post-Training in Changing Environments](https://www.fllmpt-work.shop/program/), Paris, Dec 2026
+* **When the Environment Is Other Agents: Cooperation of LLM Agents Under Changing Partners, Incentives and Feedback**, invited talk at the NeurIPS 2026 workshop on [Foundations of LLM Post-Training in Changing Environments](https://www.fllmpt-work.shop/program/), Paris, Dec 2026
 * **Keynote**, [LLM Agents for Social Simulation Workshop](https://lassworkshop26.github.io/), CIKM 2026, Nov 2026
 * **Invited talk**, Department of Chemistry, University of Liverpool, Nov 2026
 * **Invited speaker**, [HKIAS International Conference on Multi-Agent Systems and AI 2026](https://www.cityu.edu.hk/ias/prd/event/multi-agent-system-and-ai-2026/), City University of Hong Kong, Oct 2026
