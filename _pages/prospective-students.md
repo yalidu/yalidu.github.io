@@ -32,6 +32,6 @@ To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject
 
 ## Visiting PhD Researchers
 
-I host visiting PhD researchers, remotely and in person. I am not able to host undergraduate or master's visiting students or interns. Formal visits are arranged through King's [Visiting Research Students](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students) programme.
+I host visiting PhD researchers, primarily in person. I am not able to host undergraduate or master's visiting students or interns. Formal visits are arranged through King's [Visiting Research Students](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students) programme.
 
-To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `KCL-Visit | Your Name`, attaching your CV and the dates and length of the visit you have in mind.
+To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `KCL-Visit | Your Name`, attaching your CV, the dates and length of the visit you have in mind, and a short proposal (1–2 pages) outlining the project you would like to explore during the visit, with a timeline.
