@@ -30,8 +30,8 @@ Funded postdoc positions are announced on the [home page]({{ '/' | relative_url 
 
 To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `KCL-PostDoc | Your Name`, attaching your CV and a short research proposal.
 
-## Visiting Students and Interns
+## Visiting PhD Researchers
 
-I host (remote and in-person) visiting students. Formal visits are arranged through King's [Visiting Research Students](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students) programme.
+I host visiting PhD researchers, remotely and in person. I am not able to host undergraduate or master's visiting students or interns. Formal visits are arranged through King's [Visiting Research Students](https://www.kcl.ac.uk/study/postgraduate-research/visiting-research-students) programme.
 
 To enquire, email [yali.du@kcl.ac.uk](mailto:yali.du@kcl.ac.uk) with the subject line `KCL-Visit | Your Name`, attaching your CV and the dates and length of the visit you have in mind.
